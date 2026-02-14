@@ -1,0 +1,9 @@
+a simple script that gets currency exchange rates from iban.com and saved data in a json file
+
+a VPN is needed to run the script
+
+how to run:
+1-install node js from : https://nodejs.org/en/download
+2-open project folder in terminal
+3-run command "npm install" in terminal
+4-run node "index.js" in terminal 
